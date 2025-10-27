@@ -8,3 +8,5 @@ Minimal contracts + tests to kickstart EVM development (Foundry/Hardhat).
 - Deploy scripts (placeholder)
 
 **Keywords:** solidity, evm, crypto, web3, smart contract
+
+commit
